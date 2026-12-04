@@ -1,0 +1,84 @@
+================================================================================
+COMMAND: ls -la ~
+TIMESTAMP: Friday 04 December 2026 11:08:16 AM IST
+================================================================================
+total 196
+drwx------ 19 paramveer paramveer  4096 Dec  4 11:03 .
+drwxr-xr-x  3 root      root       4096 Sep 18 15:11 ..
+-rw-r--r--  1 paramveer paramveer   220 Sep 18 15:11 .bash_logout
+-rw-r--r--  1 paramveer paramveer  5578 Sep 18 15:11 .bashrc
+-rw-r--r--  1 paramveer paramveer  3526 Sep 18 15:11 .bashrc.original
+drwxrwxr-x 11 paramveer paramveer  4096 Dec  4 09:42 .cache
+drwxr-xr-x 15 paramveer paramveer  4096 Dec  4 09:57 .config
+drwxr-xr-x  2 paramveer paramveer  4096 Dec  4 10:58 Desktop
+drwxrwxr-x  8 paramveer paramveer  4096 Dec  4 10:12 DeveloperPortfolio
+-rw-r--r--  1 paramveer paramveer    35 Sep 20 11:36 .dmrc
+drwxr-xr-x  2 paramveer paramveer  4096 Sep 20 11:36 Documents
+drwxr-xr-x  2 paramveer paramveer  4096 Sep 20 11:36 Downloads
+-rw-r--r--  1 paramveer paramveer 11759 Sep 18 15:11 .face
+lrwxrwxrwx  1 paramveer root          5 Sep 18 15:11 .face.icon -> .face
+-rw-rw-r--  1 paramveer paramveer   108 Dec  4 11:00 .gitconfig
+-rw-------  1 paramveer paramveer    70 Dec  4 11:03 .git-credentials
+drwx------  3 paramveer paramveer  4096 Sep 20 11:36 .gnupg
+-rw-------  1 paramveer paramveer     0 Sep 20 11:36 .ICEauthority
+drwxr-xr-x  3 paramveer paramveer  4096 Sep 18 15:11 .java
+drwxr-xr-x  5 paramveer paramveer  4096 Sep 20 11:36 .local
+drwxrwxr-x  5 paramveer paramveer  4096 Dec  4 09:42 .mozilla
+drwxr-xr-x  2 paramveer paramveer  4096 Sep 20 11:36 Music
+drwxr-xr-x  2 paramveer paramveer  4096 Sep 20 11:36 Pictures
+-rw-r--r--  1 paramveer paramveer   807 Sep 18 15:11 .profile
+drwxr-xr-x  2 paramveer paramveer  4096 Sep 20 11:36 Projects
+drwxr-xr-x  2 paramveer paramveer  4096 Sep 20 11:36 Public
+drwx------  3 paramveer paramveer  4096 Sep 20 11:36 .ssh
+-rw-r--r--  1 paramveer paramveer     0 Oct 26 11:23 .sudo_as_admin_successful
+drwxr-xr-x  2 paramveer paramveer  4096 Sep 20 11:36 Templates
+-rw-r-----  1 paramveer paramveer     5 Dec  4 10:38 .vboxclient-clipboard-tty7-control.pid
+-rw-r-----  1 paramveer paramveer     5 Dec  4 10:38 .vboxclient-clipboard-tty7-service.pid
+-rw-r-----  1 paramveer paramveer     5 Dec  4 10:38 .vboxclient-draganddrop-tty7-control.pid
+-rw-r-----  1 paramveer paramveer     5 Dec  4 10:38 .vboxclient-draganddrop-tty7-service.pid
+-rw-r-----  1 paramveer paramveer     5 Dec  4 10:38 .vboxclient-hostversion-tty7-control.pid
+-rw-r-----  1 paramveer paramveer     5 Dec  4 10:38 .vboxclient-seamless-tty7-control.pid
+-rw-r-----  1 paramveer paramveer     5 Dec  4 10:38 .vboxclient-seamless-tty7-service.pid
+-rw-r-----  1 paramveer paramveer     5 Dec  4 10:38 .vboxclient-vmsvga-session-tty7-control.pid
+-rw-r-----  1 paramveer paramveer     5 Dec  4 10:38 .vboxclient-vmsvga-session-tty7-service.pid
+drwxr-xr-x  2 paramveer paramveer  4096 Sep 20 11:36 Videos
+-rw-------  1 paramveer paramveer    49 Dec  4 10:38 .Xauthority
+-rw-------  1 paramveer paramveer  4585 Dec  4 10:49 .xsession-errors
+-rw-------  1 paramveer paramveer  4957 Dec  4 09:58 .xsession-errors.old
+-rw-r--r--  1 paramveer paramveer   336 Sep 18 15:11 .zprofile
+-rw-------  1 paramveer paramveer  1342 Dec  4 10:30 .zsh_history
+-rw-r--r--  1 paramveer paramveer 10882 Sep 18 15:11 .zshrc
+
+================================================================================
+COMMAND: ps aux | head -10
+================================================================================
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.5  25900 15684 ?        Ss   10:38   0:01 /sbin/init splash
+root           2  0.0  0.0      0     0 ?        S    10:38   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    10:38   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   10:38   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   10:38   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   10:38   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   10:38   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   10:38   0:00 [kworker/R-netns]
+root          11  0.0  0.0      0     0 ?        I    10:38   0:00 [kworker/0:1-events]
+
+================================================================================
+COMMAND: df -h
+================================================================================
+Filesystem      Size  Used Avail Use% Mounted on
+udev            1.5G     0  1.5G   0% /dev
+tmpfs           298M 1004K  297M   1% /run
+/dev/sda1        19G   15G  3.1G  83% /
+tmpfs           1.5G  4.0K  1.5G   1% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.5G  8.0K  1.5G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           298M  116K  298M   1% /run/user/1000
+
+================================================================================
+COMMAND: free -h
+================================================================================
+               total        used        free      shared  buff/cache   available
+Mem:           2.9Gi       1.9Gi       379Mi        39Mi       834Mi       1.0Gi
+Swap:          1.1Gi       318Mi       782Mi
