@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+pycache/
+*.pyc
+
+# Environment secrets
+.env
+
+# OS files
+.DS_Store
