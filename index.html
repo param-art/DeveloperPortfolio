@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>param-art | Developer Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --accent-color: #38bdf8;
+            --accent-hover: #0284c7;
+            --text-color: #f8fafc;
+            --muted-color: #94a3b8;
+            --border-color: #334155;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 1.5rem;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem 0;
+        }
+
+        header {
+            text-align: center;
+            padding: 3rem 1rem;
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 2.5rem;
+        }
+
+        .badge-main {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.15);
+            color: var(--accent-color);
+            padding: 0.3rem 0.9rem;
+            border-radius: 9999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            border: 1px solid rgba(56, 189, 248, 0.3);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            font-size: 1.15rem;
+            color: var(--muted-color);
+            margin-bottom: 1rem;
+        }
+
+        section {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+        }
+
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-top: 1rem;
+        }
+
+        .skill-badge {
+            background: rgba(56, 189, 248, 0.1);
+            color: var(--accent-color);
+            padding: 0.4rem 0.85rem;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            border: 1px solid var(--border-color);
+        }
+
+        .project-card {
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .project-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--accent-color);
+            color: #0f172a;
+            padding: 0.6rem 1.25rem;
+            border-radius: 6px;
+            font-weight: 600;
+            text-decoration: none;
+            margin-top: 1rem;
+            transition: background 0.2s;
+        }
+
+        .btn:hover {
+            background: var(--accent-hover);
+        }
+
+        .contact-links {
+            display: flex;
+            gap: 1.25rem;
+            flex-wrap: wrap;
+            margin-top: 1rem;
+        }
+
+        .contact-link {
+            color: var(--text-color);
+            text-decoration: none;
+            background: rgba(15, 23, 42, 0.6);
+            padding: 0.6rem 1.2rem;
+            border-radius: 6px;
+            border: 1px solid var(--border-color);
+            transition: border-color 0.2s;
+        }
+
+        .contact-link:hover {
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 0;
+            color: var(--muted-color);
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="badge-main">BEGINNER DEVELOPER ECOSYSTEM PORTFOLIO</div>
+            <h1>param-art</h1>
+            <p class="subtitle">BCA(AI&DS) | Batch 2026–2029</p>
+            <p style="color: var(--muted-color); max-width: 600px; margin: 0 auto;">
+                Undergraduate developer specializing in Linux systems engineering, POSIX shell automation, and RESTful web integrations.
+            </p>
+        </header>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                I am a Computer Science student passionate about systems-level foundations, automation, and open-source ecosystems. My core focus is developing clean, maintainable software and building a solid foundation across Linux systems administration, version control, and cloud-native practices.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <span class="skill-badge">Linux Administration</span>
+                <span class="skill-badge">Bash Shell Automation</span>
+                <span class="skill-badge">Git & GitHub</span>
+                <span class="skill-badge">RESTful APIs</span>
+                <span class="skill-badge">JSON & jq</span>
+                <span class="skill-badge">Python</span>
+                <span class="skill-badge">C/C++</span>
+                <span class="skill-badge">HTML5 / Modern CSS</span>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Featured Projects</h2>
+            <div class="project-card">
+                <div class="project-title">DeveloperPortfolio: Ecosystem Engineering Capstone</div>
+                <p>
+                    A comprehensive technical repository demonstrating proficiency in workstation hardware auditing, POSIX-compliant diagnostic and backup scripting, REST API parsing, and structured engineering documentation.
+                </p>
+                <a href="https://github.com/param-art/DeveloperPortfolio" class="btn" target="_blank" rel="noopener noreferrer">
+                    View on GitHub &rarr;
+                </a>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact & Profiles</h2>
+            <p style="color: var(--muted-color);">Feel free to connect or view my code repositories:</p>
+            <div class="contact-links">
+                <a href="https://github.com/param-art" class="contact-link" target="_blank" rel="noopener noreferrer">
+                    GitHub Profile
+                </a>
+                <a href="https://linkedin.com/in/param-art" class="contact-link" target="_blank" rel="noopener noreferrer">
+                    LinkedIn Profile
+                </a>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 param-art. Built with HTML5 and CSS3. Hosted on GitHub Pages.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
