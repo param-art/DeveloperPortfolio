@@ -3,222 +3,297 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>param-art | Developer Portfolio</title>
-    <style>
-        :root {
-            --bg-color: #0f172a;
-            --card-bg: #1e293b;
-            --accent-color: #38bdf8;
-            --accent-hover: #0284c7;
-            --text-color: #f8fafc;
-            --muted-color: #94a3b8;
-            --border-color: #334155;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-        }
-
-        body {
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            line-height: 1.6;
-            padding: 1.5rem;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 2rem 0;
-        }
-
-        header {
-            text-align: center;
-            padding: 3rem 1rem;
-            border-bottom: 1px solid var(--border-color);
-            margin-bottom: 2.5rem;
-        }
-
-        .badge-main {
-            display: inline-block;
-            background: rgba(56, 189, 248, 0.15);
-            color: var(--accent-color);
-            padding: 0.3rem 0.9rem;
-            border-radius: 9999px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            margin-bottom: 1rem;
-            border: 1px solid rgba(56, 189, 248, 0.3);
-        }
-
-        h1 {
-            font-size: 2.5rem;
-            margin-bottom: 0.5rem;
-        }
-
-        .subtitle {
-            font-size: 1.15rem;
-            color: var(--muted-color);
-            margin-bottom: 1rem;
-        }
-
-        section {
-            background: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 10px;
-            padding: 2rem;
-            margin-bottom: 2rem;
-        }
-
-        h2 {
-            font-size: 1.5rem;
-            color: var(--accent-color);
-            margin-bottom: 1rem;
-        }
-
-        .skills-grid {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.75rem;
-            margin-top: 1rem;
-        }
-
-        .skill-badge {
-            background: rgba(56, 189, 248, 0.1);
-            color: var(--accent-color);
-            padding: 0.4rem 0.85rem;
-            border-radius: 6px;
-            font-size: 0.9rem;
-            border: 1px solid var(--border-color);
-        }
-
-        .project-card {
-            background: rgba(15, 23, 42, 0.6);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            padding: 1.5rem;
-            margin-top: 1rem;
-        }
-
-        .project-title {
-            font-size: 1.25rem;
-            font-weight: 700;
-            color: var(--text-color);
-            margin-bottom: 0.5rem;
-        }
-
-        .btn {
-            display: inline-block;
-            background: var(--accent-color);
-            color: #0f172a;
-            padding: 0.6rem 1.25rem;
-            border-radius: 6px;
-            font-weight: 600;
-            text-decoration: none;
-            margin-top: 1rem;
-            transition: background 0.2s;
-        }
-
-        .btn:hover {
-            background: var(--accent-hover);
-        }
-
-        .contact-links {
-            display: flex;
-            gap: 1.25rem;
-            flex-wrap: wrap;
-            margin-top: 1rem;
-        }
-
-        .contact-link {
-            color: var(--text-color);
-            text-decoration: none;
-            background: rgba(15, 23, 42, 0.6);
-            padding: 0.6rem 1.2rem;
-            border-radius: 6px;
-            border: 1px solid var(--border-color);
-            transition: border-color 0.2s;
-        }
-
-        .contact-link:hover {
-            border-color: var(--accent-color);
-            color: var(--accent-color);
-        }
-
-        footer {
-            text-align: center;
-            padding: 2rem 0;
-            color: var(--muted-color);
-            font-size: 0.85rem;
-        }
-    </style>
+    <title>Paramveer | Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- Navbar -->
+    <header>
+        <div class="navbar">
+            <a href="#home" class="logo">Param.dev</a>
+            <nav class="links">
+                <a href="#home" class="links">Home</a>
+                <a href="#about" class="links">About</a>
+                <a href="#skill" class="links">Skills</a>
+                <a href="#project" class="links">Projects</a>
+                <a href="#achivement" class="links">Achievements</a>
+                <a href="#contact" class="links">Contact</a>
+            </nav>
+        </div>
+    </header>
 
-    <div class="container">
-        <header>
-            <div class="badge-main">BEGINNER DEVELOPER ECOSYSTEM PORTFOLIO</div>
-            <h1>param-art</h1>
-            <p class="subtitle">BCA(AI&DS) | Batch 2026–2029</p>
-            <p style="color: var(--muted-color); max-width: 600px; margin: 0 auto;">
-                Undergraduate developer specializing in Linux systems engineering, POSIX shell automation, and RESTful web integrations.
-            </p>
-        </header>
+    <main>
+        <!-- Home Section -->
+        <div id="home" class="page">
+            <section class="upper">
+                <div class="content">
+                    <p class="hello">Hello, 👋</p>
+                    <span style="color: white;" class="intro">I'm Paramveer,</span>
+                    <br>
+                    <span class="intro">a Student Developer.</span>
+                    <p style="color: white; margin: 20px 0; max-width: 550px; font-size: 1.1rem; line-height: 1.6;">
+                        B.Tech Computer Science & Engineering | Batch 2024–2028.<br>
+                        I love coding, designing websites, exploring Linux systems, and turning creative ideas into real projects.
+                    </p>
+                    <a href="#project" class="pro_button">View Projects</a>
+                    <a href="#about" class="ab_button">About</a>
+                </div>
+                <div class="profile">
+                    <!-- Image removed; styled coder avatar -->
+                    <div class="avatar-icon">👨‍💻</div>
+                    <span class="badge">Coder ✨</span>
+                </div>
+            </section>
 
-        <section id="about">
-            <h2>About Me</h2>
-            <p>
-                I am a Computer Science student passionate about systems-level foundations, automation, and open-source ecosystems. My core focus is developing clean, maintainable software and building a solid foundation across Linux systems administration, version control, and cloud-native practices.
-            </p>
-        </section>
+            <section class="inner_body">
+                <h2 class="title">Welcome to My Portfolio</h2>
+                <p class="intr">Here's a little look at what I learn and create.</p>
+                <div class="blocks">
+                    <div class="block">
+                        <div class="block_logo">🎓</div>
+                        <h3 class="block_heading">My Story</h3>
+                        <p class="block_intro">Discover my interests, education, and career goals.</p>
+                        <a href="#about" class="block_link">Know me</a>
+                    </div>
+                    <div class="block">
+                        <div class="block_logo">💻</div>
+                        <h3 class="block_heading">My Work</h3>
+                        <p class="block_intro">Explore Linux scripts, APIs, websites, and creative projects.</p>
+                        <a href="#project" class="block_link">Explore</a>
+                    </div>
+                    <div class="block">
+                        <div class="block_logo">🏆</div>
+                        <h3 class="block_heading">My Achievements</h3>
+                        <p class="block_intro">See my learning milestones and accomplishments.</p>
+                        <a href="#achivement" class="block_link">View More</a>
+                    </div>
+                </div>
+            </section>
+        </div>
 
-        <section id="skills">
-            <h2>Technical Skills</h2>
-            <div class="skills-grid">
-                <span class="skill-badge">Linux Administration</span>
-                <span class="skill-badge">Bash Shell Automation</span>
-                <span class="skill-badge">Git & GitHub</span>
-                <span class="skill-badge">RESTful APIs</span>
-                <span class="skill-badge">JSON & jq</span>
-                <span class="skill-badge">Python</span>
-                <span class="skill-badge">C/C++</span>
-                <span class="skill-badge">HTML5 / Modern CSS</span>
-            </div>
-        </section>
+        <!-- About Section -->
+        <div id="about" class="page">
+            <section class="second_section">
+                <h1 class="section_title">About Me 👋</h1>
+                <p class="section_intro">Get to know the person behind the projects.</p>
+                <div class="about_layout">
+                    <div class="story">
+                        <h2 class="story_heading">My Story</h2>
+                        <p class="story_">
+                            Hi! I'm Paramveer, a curious Computer Science student who loves discovering how technology works. I started learning coding because I wanted to create my own websites, software, and tools.
+                            <br><br>
+                            I believe that every mistake is an opportunity to learn. My goal is to build strong systems foundations across Linux, automation, and full-stack web development.
+                        </p>
+                        <h3 class="hobbies">My Hobbies</h3>
+                        <p class="story_">📚 Reading books and learning new technology</p>
+                        <p class="story_">🎨 Drawing and designing web interfaces</p>
+                        <p class="story_">💻 Writing Bash automation scripts and web apps</p>
+                        <p class="story_">⚽ Playing outdoor games</p>
+                    </div>
+                    <div class="fact">
+                        <h3 class="fact_head">Quick Facts</h3>
+                        <p class="fact_point"><b>🎓 Year:</b> 1st Year (B.Tech CSE)</p>
+                        <p class="fact_point"><b>📍 City:</b> Rewari, India</p>
+                        <p class="fact_point"><b>💡 Interest:</b> Systems & Web Development</p>
+                        <p class="fact_point"><b>🚀 Dream:</b> Build an LLM & Cloud Systems</p>
+                        <p class="fact_point"><b>🌱 Currently:</b> Mastering Linux, Bash & CSS</p>
+                    </div>
+                </div>
+                <a href="#skill" class="story_link">Explore My Skills</a>
+            </section>
+        </div>
 
-        <section id="projects">
-            <h2>Featured Projects</h2>
-            <div class="project-card">
-                <div class="project-title">DeveloperPortfolio: Ecosystem Engineering Capstone</div>
-                <p>
-                    A comprehensive technical repository demonstrating proficiency in workstation hardware auditing, POSIX-compliant diagnostic and backup scripting, REST API parsing, and structured engineering documentation.
-                </p>
-                <a href="https://github.com/param-art/DeveloperPortfolio" class="btn" target="_blank" rel="noopener noreferrer">
-                    View on GitHub &rarr;
-                </a>
-            </div>
-        </section>
+        <!-- Skills Section -->
+        <div id="skill" class="page">
+            <section class="second_section">
+                <h1 class="section_heading">My Skills 🚀</h1>
+                <p class="section_intro">Technical skills I'm learning and practicing every day.</p>
+                <div class="blocks">
+                    <div class="block">
+                        <div class="block_logo">🐧</div>
+                        <h3 class="block_heading">Linux & Bash</h3>
+                        <p class="block_intro">System diagnostics, CLI utilities, and POSIX shell automation.</p>
+                        <div class="skill_label">
+                            <h3>Proficiency</h3>
+                            <h3>80%</h3>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" style="width:80%; height:100%; background-color: #10b981;"></div>
+                        </div>
+                    </div>
+                    <div class="block">
+                        <div class="block_logo">🌐</div>
+                        <h3 class="block_heading">HTML5</h3>
+                        <p class="block_intro">Building structured and accessible semantic web pages.</p>
+                        <div class="skill_label">
+                            <h3>Learning</h3>
+                            <h3>85%</h3>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" style="width:85%; height:100%; background-color: #10b981;"></div>
+                        </div>
+                    </div>
+                    <div class="block">
+                        <div class="block_logo">🎨</div>
+                        <h3 class="block_heading">CSS3 & Flexbox</h3>
+                        <p class="block_intro">Adding colors, responsive layouts, spacing, and animations.</p>
+                        <div class="skill_label">
+                            <h3>Practising</h3>
+                            <h3>75%</h3>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" style="width:75%; height:100%; background-color: #10b981;"></div>
+                        </div>
+                    </div>
+                    <div class="block">
+                        <div class="block_logo">🔌</div>
+                        <h3 class="block_heading">Git & REST APIs</h3>
+                        <p class="block_intro">Version control workflows, API data fetching, and JSON parsing.</p>
+                        <div class="skill_label">
+                            <h3>Exploring</h3>
+                            <h3>75%</h3>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" style="width:75%; height:100%; background-color: #10b981;"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
 
-        <section id="contact">
-            <h2>Contact & Profiles</h2>
-            <p style="color: var(--muted-color);">Feel free to connect or view my code repositories:</p>
-            <div class="contact-links">
-                <a href="https://github.com/param-art" class="contact-link" target="_blank" rel="noopener noreferrer">
-                    GitHub Profile
-                </a>
-                <a href="https://linkedin.com/in/param-art" class="contact-link" target="_blank" rel="noopener noreferrer">
-                    LinkedIn Profile
-                </a>
-            </div>
-        </section>
+        <!-- Projects Section -->
+        <div id="project" class="page">
+            <section class="second_section">
+                <h1 class="section_heading">My Projects 💻</h1>
+                <p class="section_intro">Every project is a new opportunity to build and learn.</p>
+                <div class="blocks">
+                    <!-- Required Capstone Card for CO4 Rubric -->
+                    <div class="block featured_project">
+                        <div class="block_logo">🛠️</div>
+                        <span class="projec_num">CAPSTONE PROJECT</span>
+                        <h3 class="block_heading">DeveloperPortfolio</h3>
+                        <p class="block_intro">Linux system diagnostics, automated Bash backup utilities, and REST API integration with GitHub Pages deployment.</p>
+                        <div style="margin-bottom: 20px;">
+                            <span class="tag">Linux</span>
+                            <span class="tag">Bash</span>
+                            <span class="tag">REST API</span>
+                            <span class="tag">jq</span>
+                        </div>
+                        <a href="https://github.com/param-art/DeveloperPortfolio" class="block_link" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+                    </div>
 
-        <footer>
-            <p>&copy; 2026 param-art. Built with HTML5 and CSS3. Hosted on GitHub Pages.</p>
-        </footer>
-    </div>
+                    <div class="block">
+                        <div class="block_logo">🌐</div>
+                        <span class="projec_num">PROJECT 01</span>
+                        <h3 class="block_heading">Personal Website</h3>
+                        <p class="block_intro">A personal website to introduce myself, share my interests, and display my developer portfolio.</p>
+                        <div style="margin-bottom: 20px;">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">Flexbox</span>
+                        </div>
+                    </div>
 
+                    <div class="block">
+                        <div class="block_logo">🎮</div>
+                        <span class="projec_num">PROJECT 02</span>
+                        <h3 class="block_heading">Fun Quiz App</h3>
+                        <p class="block_intro">A quiz concept with questions about science, nature, technology, and general knowledge.</p>
+                        <div style="margin-bottom: 20px;">
+                            <span class="tag">Design</span>
+                            <span class="tag">Logic</span>
+                        </div>
+                    </div>
+
+                    <div class="block">
+                        <div class="block_logo">🌱</div>
+                        <span class="projec_num">PROJECT 03</span>
+                        <h3 class="block_heading">Go Green Initiative</h3>
+                        <p class="block_intro">A responsive website sharing simple actionable ideas to help students protect the environment.</p>
+                        <div style="margin-bottom: 20px;">
+                            <span class="tag">HTML</span>
+                            <span class="tag">Flexbox</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Achievements Section -->
+        <div id="achivement" class="page">
+            <section class="second_section">
+                <h3 class="section_title">Achievements 🏆</h3>
+                <p class="section_intro">Celebrating the progress I make along the way.</p>
+                <div class="line">
+                    <div class="line_item">
+                        <h3>🌐 Built My Developer Ecosystem Portfolio</h3>
+                        <p>Engineered Linux automation tools, documented systems, and built this portfolio website.</p>
+                        <p class="key" style="color: #10b981; font-weight: bold; margin-top: 5px;">Milestone 01</p>
+                    </div>
+                    <div class="line_item">
+                        <h3>💻 Completed Shell Scripting Automation</h3>
+                        <p>Created POSIX-compliant system telemetry and directory backup utilities.</p>
+                        <p class="key" style="color: #10b981; font-weight: bold; margin-top: 5px;">Milestone 02</p>
+                    </div>
+                    <div class="line_item">
+                        <h3>🎨 Designed Responsive Web Applications</h3>
+                        <p>Mastered Flexbox, responsive layouts, and clean modern styling.</p>
+                        <p class="key" style="color: #10b981; font-weight: bold; margin-top: 5px;">Milestone 03</p>
+                    </div>
+                    <div class="line_item">
+                        <h3>🚀 My Next Goal</h3>
+                        <p>Master Data Structures & Algorithms and achieve Linux System Administrator certification.</p>
+                        <p class="key" style="color: #10b981; font-weight: bold; margin-top: 5px;">In Progress</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="page" id="contact">
+            <section class="second_section">
+                <h2 class="section_heading">Let's Connect! ✉️</h2>
+                <p class="section_intro">Have an idea or want to talk about technology? Say hello!</p>
+                <div class="contact_page">
+                    <div class="info">
+                        <h2>Get in Touch</h2>
+                        <br>
+                        <p>📍 <b>Location:</b> Rewari, Haryana, India</p>
+                        <p>💡 Open to creative engineering collaborations</p>
+                        <br>
+                        <div class="profile-links" style="display: flex; flex-direction: column; gap: 12px; margin-top: 10px;">
+                            <a href="https://github.com/param-art" target="_blank" rel="noopener noreferrer" class="contact_btn">
+                                💻 GitHub: @param-art
+                            </a>
+                            <a href="https://www.linkedin.com/in/paramveer-531a97430" target="_blank" rel="noopener noreferrer" class="contact_btn">
+                                🔗 LinkedIn: paramveer-531a97430
+                            </a>
+                        </div>
+                    </div>
+                    <div class="form">
+                        <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you for reaching out!');">
+                            <h2>Send a Message</h2>
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" placeholder="Write your message..." required></textarea>
+                            <button type="submit" class="btn">Send Message ✉️</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div>
+            <a href="#home" class="footer_link">Param 👏</a>
+            <p class="footer_intro">Turning ideas into reality.</p>
+        </div>
+        <p class="footer_intro">Made with ❤️ using HTML & CSS | © 2024 Paramveer</p>
+        <a href="#home" class="back">Back to top &uarr;</a>
+    </footer>
 </body>
 </html>

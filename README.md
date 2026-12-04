@@ -44,5 +44,6 @@ Deployed live via GitHub Pages:
 ---
 
 ## 👨‍💻 Developer Profiles
+- **Developer:** Paramveer
 - **GitHub:** [@param-art](https://github.com/param-art)
-- **LinkedIn:** [param-art on LinkedIn](https://linkedin.com/in/param-art)
+- **LinkedIn:** [Paramveer on LinkedIn](https://www.linkedin.com/in/paramveer-531a97430)
