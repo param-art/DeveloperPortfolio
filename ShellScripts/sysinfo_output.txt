@@ -1,0 +1,27 @@
+======================================================================
+               DEVELOPER WORKSTATION SYSTEM REPORT                    
+======================================================================
+Author Name    : param-art
+Roll / ID No.  : DEV-2024-001
+Generated On   : 2026-12-04 11:20:42 IST
+Hostname       : kali
+----------------------------------------------------------------------
+[+] CPU Information:
+    CPU Model   : 12th Gen Intel(R) Core(TM) i5-12450H
+    Total Cores : 4
+
+[+] Memory Utilization:
+    Total Memory: 2.9Gi
+    Used Memory : 1.9Gi
+    Available   : 998Mi
+
+[+] Top 3 Processes by CPU Usage:
+    PID      USER         %CPU     %MEM     COMMAND
+    --------------------------------------------------------
+    25959 paramve+  100  0.1 ps
+    2332 paramve+ 25.3 19.4 firefox-esr
+    2657 paramve+ 22.4 10.4 Isolated Web Co
+
+======================================================================
+Report generated successfully.
+======================================================================
